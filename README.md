@@ -1,16 +1,36 @@
-## Hi there 👋
+# 🧠 Data Science Beginner Project
 
-<!--
-**12grandsBlockchain/12grandsBlockchain** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Welcome to your first step into Data Science! 🚀  
+Created by **Sohail Ahmed**
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 📌 Table of Contents
+
+- Introduction
+- Project Structure
+- Installation
+- Usage
+- Features
+- Technologies Used
+- Learning Goals
+- Contributing
+- License
+
+---
+
+## 📖 Introduction
+
+This project is a beginner-friendly data science project that walks through:
+
+- Data collection
+- Data cleaning
+- Exploratory Data Analysis (EDA)
+- Visualization
+- Basic Machine Learning
+
+It is designed to help you understand the complete data science workflow.
+
+---
+
+## 📁 Project Structure
